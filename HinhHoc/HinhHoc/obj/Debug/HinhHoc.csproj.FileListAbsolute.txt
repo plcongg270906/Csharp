@@ -1,0 +1,7 @@
+D:\Csharp\HinhHoc\HinhHoc\bin\Debug\HinhHoc.exe.config
+D:\Csharp\HinhHoc\HinhHoc\bin\Debug\HinhHoc.exe
+D:\Csharp\HinhHoc\HinhHoc\bin\Debug\HinhHoc.pdb
+D:\Csharp\HinhHoc\HinhHoc\obj\Debug\HinhHoc.csproj.AssemblyReference.cache
+D:\Csharp\HinhHoc\HinhHoc\obj\Debug\HinhHoc.csproj.CoreCompileInputs.cache
+D:\Csharp\HinhHoc\HinhHoc\obj\Debug\HinhHoc.exe
+D:\Csharp\HinhHoc\HinhHoc\obj\Debug\HinhHoc.pdb

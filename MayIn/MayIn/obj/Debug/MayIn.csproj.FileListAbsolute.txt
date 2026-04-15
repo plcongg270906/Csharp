@@ -1,0 +1,7 @@
+D:\Csharp\MayIn\MayIn\bin\Debug\MayIn.exe.config
+D:\Csharp\MayIn\MayIn\bin\Debug\MayIn.exe
+D:\Csharp\MayIn\MayIn\bin\Debug\MayIn.pdb
+D:\Csharp\MayIn\MayIn\obj\Debug\MayIn.csproj.AssemblyReference.cache
+D:\Csharp\MayIn\MayIn\obj\Debug\MayIn.csproj.CoreCompileInputs.cache
+D:\Csharp\MayIn\MayIn\obj\Debug\MayIn.exe
+D:\Csharp\MayIn\MayIn\obj\Debug\MayIn.pdb

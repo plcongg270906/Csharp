@@ -1,0 +1,7 @@
+D:\Csharp\Point\Point\bin\Debug\Point.exe.config
+D:\Csharp\Point\Point\bin\Debug\Point.exe
+D:\Csharp\Point\Point\bin\Debug\Point.pdb
+D:\Csharp\Point\Point\obj\Debug\Point.csproj.AssemblyReference.cache
+D:\Csharp\Point\Point\obj\Debug\Point.csproj.CoreCompileInputs.cache
+D:\Csharp\Point\Point\obj\Debug\Point.exe
+D:\Csharp\Point\Point\obj\Debug\Point.pdb

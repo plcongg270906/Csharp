@@ -1,0 +1,7 @@
+D:\Csharp\Circle\Circle\bin\Debug\Circle.exe.config
+D:\Csharp\Circle\Circle\bin\Debug\Circle.exe
+D:\Csharp\Circle\Circle\bin\Debug\Circle.pdb
+D:\Csharp\Circle\Circle\obj\Debug\Circle.csproj.AssemblyReference.cache
+D:\Csharp\Circle\Circle\obj\Debug\Circle.csproj.CoreCompileInputs.cache
+D:\Csharp\Circle\Circle\obj\Debug\Circle.exe
+D:\Csharp\Circle\Circle\obj\Debug\Circle.pdb

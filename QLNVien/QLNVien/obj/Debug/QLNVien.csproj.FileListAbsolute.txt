@@ -1,0 +1,7 @@
+D:\Csharp\QLNVien\QLNVien\bin\Debug\QLNVien.exe.config
+D:\Csharp\QLNVien\QLNVien\bin\Debug\QLNVien.exe
+D:\Csharp\QLNVien\QLNVien\bin\Debug\QLNVien.pdb
+D:\Csharp\QLNVien\QLNVien\obj\Debug\QLNVien.csproj.AssemblyReference.cache
+D:\Csharp\QLNVien\QLNVien\obj\Debug\QLNVien.csproj.CoreCompileInputs.cache
+D:\Csharp\QLNVien\QLNVien\obj\Debug\QLNVien.exe
+D:\Csharp\QLNVien\QLNVien\obj\Debug\QLNVien.pdb
