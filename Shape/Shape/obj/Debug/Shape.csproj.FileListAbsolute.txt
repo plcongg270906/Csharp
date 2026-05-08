@@ -1,0 +1,7 @@
+D:\Csharp\Csharp\Shape\Shape\bin\Debug\Shape.exe.config
+D:\Csharp\Csharp\Shape\Shape\bin\Debug\Shape.exe
+D:\Csharp\Csharp\Shape\Shape\bin\Debug\Shape.pdb
+D:\Csharp\Csharp\Shape\Shape\obj\Debug\Shape.csproj.AssemblyReference.cache
+D:\Csharp\Csharp\Shape\Shape\obj\Debug\Shape.csproj.CoreCompileInputs.cache
+D:\Csharp\Csharp\Shape\Shape\obj\Debug\Shape.exe
+D:\Csharp\Csharp\Shape\Shape\obj\Debug\Shape.pdb

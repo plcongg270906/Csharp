@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Csharp\\MayIn\\",
+  "WorkspaceRootPath": "D:\\Csharp\\Csharp\\MayIn\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D1E37024-E6CF-45B2-AE28-6E2C0F24CE87}|MayIn\\MayIn.csproj|d:\\csharp\\mayin\\mayin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E37024-E6CF-45B2-AE28-6E2C0F24CE87}|MayIn\\MayIn.csproj|solutionrelative:mayin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Csharp\\Csharp\\MayIn\\MayIn\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MayIn\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,9 +20,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Csharp\\MayIn\\MayIn\\Program.cs",
+              "DocumentMoniker": "D:\\Csharp\\Csharp\\MayIn\\MayIn\\Program.cs",
               "RelativeDocumentMoniker": "MayIn\\Program.cs",
-              "ToolTip": "D:\\Csharp\\MayIn\\MayIn\\Program.cs",
+              "ToolTip": "D:\\Csharp\\Csharp\\MayIn\\MayIn\\Program.cs",
               "RelativeToolTip": "MayIn\\Program.cs",
               "ViewState": "AgIAAHcAAAAAAAAAAAAtwHoAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

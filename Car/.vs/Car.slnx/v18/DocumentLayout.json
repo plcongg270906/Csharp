@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Csharp\\Car\\",
+  "WorkspaceRootPath": "D:\\Csharp\\Csharp\\Car\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E3CD68F2-FDB2-45FE-A97B-AA764688716A}|Car\\Car.csproj|d:\\csharp\\car\\car\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E3CD68F2-FDB2-45FE-A97B-AA764688716A}|Car\\Car.csproj|d:\\csharp\\csharp\\car\\car\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E3CD68F2-FDB2-45FE-A97B-AA764688716A}|Car\\Car.csproj|solutionrelative:car\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Csharp\\Car\\Car\\Program.cs",
+              "DocumentMoniker": "D:\\Csharp\\Csharp\\Car\\Car\\Program.cs",
               "RelativeDocumentMoniker": "Car\\Program.cs",
-              "ToolTip": "D:\\Csharp\\Car\\Car\\Program.cs",
+              "ToolTip": "D:\\Csharp\\Csharp\\Car\\Car\\Program.cs",
               "RelativeToolTip": "Car\\Program.cs",
-              "ViewState": "AgIAAIcAAAAAAAAAAAAAAFcAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAJ0AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-23T00:36:05.796Z",
               "EditorCaption": ""
